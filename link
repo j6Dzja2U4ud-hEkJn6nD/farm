@@ -60,4 +60,4 @@ fi
 
 # ссылка найдена — запускаем обработчик
 echo "Ссылка найдена, запускаю обработчик..."
-curl -Ls https://raw.githubusercontent.com/j6Dzja2U4ud-hEkJn6nD/farm/refs/heads/main/link | bash
+printf "%s" "$(python ~/GetKey/main.py "$(cat /storage/emulated/0/Settings/link.txt)" | grep -o "FREE_[a-zA-Z0-9]*" | head -n 1)" > /storage/emulated/0/Delta/Internals/Cache/license
