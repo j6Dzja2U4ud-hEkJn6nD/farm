@@ -1,6 +1,17 @@
 am start -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -p com.roblox.clienu
-
 sleep 5
+su -c "am start -a android.intent.action.VIEW -d 'https://www.roblox.com/share?code=abce912744c43f4facc68f5ceca9d5d5&type=Server' com.roblox.clienu"
+
+
+am start -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -p com.roblox.clienv
+sleep 5
+su -c "am start -a android.intent.action.VIEW -d 'https://www.roblox.com/share?code=abce912744c43f4facc68f5ceca9d5d5&type=Server' com.roblox.clienv"
+
+sleep 30
+
+am start -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -p com.roblox.clienu
+
+sleep 10
 
 am start -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -p com.roblox.clienv
 
