@@ -4,10 +4,10 @@ sleep 5
 
 am start -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -p com.roblox.clienv
 
-sleep 5
+sleep 10
 
 am start -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -p com.roblox.clienu
 
-sleep 5
+sleep 10
 
 am start -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -p com.roblox.clienv
